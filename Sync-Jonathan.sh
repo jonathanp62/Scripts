@@ -1,6 +1,7 @@
 #!/usr/bin/env zsh
 
-# @(#)Sync-Jonathan.sh  0.3.6 	12/10/2026
+# @(#)Sync-Jonathan.sh  0.3.7 	12/18/2026
+# @(#)Sync-Jonathan.sh  0.3.6   12/10/2026
 # @(#)Sync-Jonathan.sh  0.3.5 	11/09/2026
 # @(#)Sync-Jonathan.sh  0.3.4 	08/24/2026
 # @(#)Sync-Jonathan.sh  0.3.3 	07/18/2026
@@ -68,7 +69,7 @@
 #
 # @author       Jonathan Parker
 # @since        0.1.0
-# @version      0.3.6
+# @version      0.3.7
 # @updated      $LastChangedDate: 2025-04-22 15:31:46 -0400 (Tue, 22 Apr 2025) $
 # @revision     $LastChangedRevision: 14294 $
 
@@ -455,6 +456,8 @@ echo "Syncing ${HOME_DIR}/SoapUI-Projects..."
 ${RSYNC} "${OPTS_DELETE[@]}" ${HOME_DIR}/SoapUI-Projects "${BKUP_DIR}"
 echo "Syncing ${HOME_DIR}/Solarized..."
 ${RSYNC} "${OPTS_DELETE[@]}" ${HOME_DIR}/Solarized "${BKUP_DIR}"
+echo "Syncing ${HOME_DIR}/Swift-Projects..."
+${RSYNC} "${OPTS_DELETE[@]}" ${HOME_DIR}/Swift-Projects "${BKUP_DIR}"
 echo "Syncing ${HOME_DIR}/Temp..."
 ${RSYNC} "${OPTS_DELETE[@]}" ${HOME_DIR}/Temp "${BKUP_DIR}"
 echo "Syncing ${HOME_DIR}/Textbook-Examples..."
